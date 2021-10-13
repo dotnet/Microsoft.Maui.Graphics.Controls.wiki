@@ -27,4 +27,8 @@ It will also include:
 
 ## When will it be available?
 
+From this moment you can use the library using our Nightly Feed: https://aka.ms/maui-graphics-controls-nightly/index.json
+
 ## Will .NET MAUI Graphics Controls be part of .NET MAUI?
+
+It could be, although at the moment it is an experimental library. The current objective is to obtain feedback about the interest and value that the library provides in order to decide whether this option is included or discarded in upcoming .NET versions.

@@ -1,6 +1,6 @@
 ## Getting Started
 
-.NET MAUI Grapghics Controls ships with each .NET 6 preview on a monthly cadence. For instructions to setup your environment and review .NET MAUI progress, check the links below:
+.NET MAUI Graphics Controls ships with each .NET 6 preview on a monthly cadence. For instructions to setup your environment and review .NET MAUI progress, check the links below:
 
 * [Build the project](https://github.com/dotnet/Microsoft.Maui.Graphics.Controls/wiki/Build-the-project)
 

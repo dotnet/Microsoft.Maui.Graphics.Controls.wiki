@@ -11,7 +11,7 @@
 
 ## FAQs
 
-Do you have questions? Do not worry, we have prepared a complete FAQ answering the most common questions.
+Do you have questions? Do not worry, we have prepared a complete [FAQ](https://github.com/dotnet/Microsoft.Maui.Graphics.Controls/wiki/FAQ) answering the most common questions.
 
 ## Feedback
 

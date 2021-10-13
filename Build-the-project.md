@@ -13,4 +13,5 @@ Open the GraphicsControls.sln, set GraphicsControls.Sample as started project an
 You can also use the command line:
 
 `dotnet build GraphicsControls.Sample -t:Run -f net6.0-android`
+
 `dotnet build GraphicsControls.Sample -t:Run -f net6.0-ios`

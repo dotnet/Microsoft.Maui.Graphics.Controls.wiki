@@ -9,3 +9,8 @@ NOTE: Visual Studio for Mac support will arrive in a future release.
 ## Build the project
 
 Open the GraphicsControls.sln, set GraphicsControls.Sample as started project and press F5.
+
+You can also use the command line:
+
+`dotnet build GraphicsControls.Sample -t:Run -f net6.0-android`
+`dotnet build GraphicsControls.Sample -t:Run -f net6.0-ios`

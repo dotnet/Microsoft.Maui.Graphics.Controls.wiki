@@ -4,6 +4,8 @@ Is a .NET MAUI experimental library that offers drawn controls allowing to choos
 
 ## Wait, drawn controls, does this mean that .NET MAUI will stop using native controls?
 
+No, these drawn controls would not replace the native controls. It will be an added option to .NET MAUI, so at any time you can choose whether to use a native control or a drawn control.
+
 ## What controls will include this library support?
 
 Currently there are the following controls:

@@ -63,6 +63,17 @@ public static class MauiProgram
     }
 }
 ```
+## How can I switch between using Cupertino, Material and Fluent design?
+
+You can pass parameters to the **ConfigureGraphicsControls** method to indicate what you want to use. For example:
+
+```csharp
+ConfigureGraphicsControls(DrawableType.Cupertino)
+```
+
+In this way we use Cupertino design in all the drawn controls.
+
+NOTE: By default, Material design is used in all drawn controls.
 
 ## Will .NET MAUI Graphics Controls be part of .NET MAUI?
 

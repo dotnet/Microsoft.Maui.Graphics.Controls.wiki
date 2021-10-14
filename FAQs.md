@@ -103,6 +103,25 @@ DrawMapper[nameof(ISliderDrawable.DrawThumb)] = (canvas, rect, drawable, slider)
 }
 ```
 
+All drawn control Handlers support a **Drawable**. A Drawable defines the set of elements to draw on the screen by the control. We can quickly switch between Cupertino, Fluent and Material where what we are really doing is, change the Drawable to use.
+
+We can set a custom Drawable in case we want to change how each part of a specific control is drawn.
+
+```csharp
+public class CustomSliderHandler : SliderHandler
+{
+     protected override ISliderDrawable CreateDrawable() => new CustomDrawable();
+}
+
+public class CustomDrawable : ViewDrawable<ISlider>, ISliderDrawable
+{
+     public void DrawBackground(ICanvas canvas, RectangleF dirtyRect, ISlider slider) { }
+     public void DrawText(ICanvas canvas, RectangleF dirtyRect, ISlider slider) { }
+     public void DrawThumb(ICanvas canvas, RectangleF dirtyRect, ISlider slider) { }
+     public void DrawTrackProgress(ICanvas canvas, RectangleF dirtyRect, ISlider slider) { }
+}
+```
+
 **NOTE:** This library is work in progress. The way to extend or create new controls could change.
 
 ## Will .NET MAUI Graphics Controls be part of .NET MAUI?

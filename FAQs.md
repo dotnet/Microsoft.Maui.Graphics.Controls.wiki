@@ -1,6 +1,6 @@
 ## What is .NET MAUI Graphics Controls?
 
-Is a .NET MAUI experimental library that offers drawn controls allowing to choose between Cupertino, Fluent and Material.
+Is a .NET MAUI **experimental **library that offers drawn controls allowing to choose between Cupertino, Fluent and Material.
 
 ## Wait, drawn controls, does this mean that .NET MAUI will stop using native controls?
 

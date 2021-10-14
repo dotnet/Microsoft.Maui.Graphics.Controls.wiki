@@ -29,7 +29,20 @@ It will also include:
 
 ## When will it be available?
 
-From this moment you can use the library using our Nightly Feed: https://aka.ms/maui-graphics-controls-nightly/index.json
+At the moment this library is experimental. Because of this we are distributing it as a NuGet package on a separate feed (aka nightly).
+
+If you want to try it out, add the nightly feed to your NuGet sources or add a NuGet.config file like below and install the Microsoft.Maui.Graphics.Controls package.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <packageSources>
+    <clear />
+    <add key="maui-graphics-controls-nightly" value="https://aka.ms/maui-graphics-controls-nightly/index.json" />
+    <add key="NuGet.org" value="https://api.nuget.org/v3/index.json" />
+  </packageSources>
+</configuration>
+```
 
 ## Will .NET MAUI Graphics Controls be part of .NET MAUI?
 

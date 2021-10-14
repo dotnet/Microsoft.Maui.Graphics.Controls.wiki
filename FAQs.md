@@ -44,6 +44,26 @@ If you want to try it out, add the nightly feed to your NuGet sources or add a N
 </configuration>
 ```
 
+## How can I use the library in my .NET MAUI application?
+
+After adding the Microsoft.Maui.Graphics.Controls package, modify the MauiProgram class to register the drawn control handlers:
+
+```csharp
+public static class MauiProgram
+{
+    public static MauiApp CreateMauiApp()
+    {
+        var appBuilder = MauiApp.CreateBuilder();
+
+        appBuilder
+            .UseMauiApp<App>()
+            .ConfigureGraphicsControls());
+
+        return appBuilder.Build();
+    }
+}
+```
+
 ## Will .NET MAUI Graphics Controls be part of .NET MAUI?
 
 It could be, although at the moment it is an experimental library. The current objective is to obtain feedback about the interest and value that the library provides in order to decide whether this option is included or discarded in upcoming .NET versions.

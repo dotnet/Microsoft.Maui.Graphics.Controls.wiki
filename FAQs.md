@@ -73,7 +73,7 @@ ConfigureGraphicsControls(DrawableType.Cupertino)
 
 In this way we use Cupertino design in all the drawn controls.
 
-NOTE: By default, Material design is used in all drawn controls.
+**NOTE:** By default, Material design is used in all drawn controls.
 
 ## Will .NET MAUI Graphics Controls be part of .NET MAUI?
 

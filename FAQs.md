@@ -75,6 +75,23 @@ In this way we use Cupertino design in all the drawn controls.
 
 **NOTE:** By default, Material design is used in all drawn controls.
 
+## How can I customize an existing drawn control?
+
+The easiest way to extend an existing drawn control is to simply override its **Draw method** to draw any extra content.
+
+```csharp
+public class CustomSliderHandler : SliderHandler
+{
+     protected override ISliderDrawable CreateDrawable() => new MaterialSliderDrawable();
+
+     public override void Draw(ICanvas canvas, RectangleF dirtyRect)
+     {
+          base.Draw(canvas, dirtyRect);
+          // Your own content
+     }
+}
+```
+
 ## Will .NET MAUI Graphics Controls be part of .NET MAUI?
 
 It could be, although at the moment it is an experimental library. The current objective is to obtain feedback about the interest and value that the library provides in order to decide whether this option is included or discarded in upcoming .NET versions.

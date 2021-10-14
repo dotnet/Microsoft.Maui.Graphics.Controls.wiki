@@ -92,6 +92,16 @@ public class CustomSliderHandler : SliderHandler
 }
 ```
 
+All drawn controls are created by **layers**. It is possible to access each layer, in addition to customizing a specific layer.
+
+As in .NET MAUI, drawn controls use Handlers and a **DrawMapper **with information about each layer.
+
+```csharp
+DrawMapper[nameof(ISliderDrawable.DrawThumb)] = (canvas, rect, drawable, slider) =>
+{
+    
+}
+```
 ## Will .NET MAUI Graphics Controls be part of .NET MAUI?
 
 It could be, although at the moment it is an experimental library. The current objective is to obtain feedback about the interest and value that the library provides in order to decide whether this option is included or discarded in upcoming .NET versions.

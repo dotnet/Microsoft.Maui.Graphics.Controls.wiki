@@ -39,6 +39,10 @@ Run the following command to check your development environment:
 
 If any tools and SDKs required by .NET MAUI are missing, maui-check will prompt you to install them. In other case, you are ready now to compile GraphicsControls!.
 
+At this point it is recommended to create a new MAUI project to check your development environment.
+
+`dotnet new --install  Microsoft.Maui.Templates`
+
 ## Build the project
 
 Open the GraphicsControls.sln with VS 2022, set GraphicsControls.Sample as started project and press F5.

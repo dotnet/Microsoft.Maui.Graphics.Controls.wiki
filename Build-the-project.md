@@ -25,9 +25,23 @@ In a command prompt or terminal, run the following command to install the .NET M
 
 NOTE: If you have trouble with the dotnet command not being found, then open the Developer Command Prompt for VS 2022 Preview and try it again.
 
+If you want to know if your environment is prepared for .NET MAUI you can use **dotnet-maui-check**. The [dotnet-maui-check](https://github.com/Redth/dotnet-maui-check) utility is a command line tool that verifies your development environment and installs any missing components.
+
+`dotnet tool install -g redth.net.MAUI.check`
+
+If you already have a previous version of maui-check installed, update it to the latest version with the following:
+
+`dotnet tool update -g redth.net.MAUI.check`
+
+Run the following command to check your development environment:
+
+`maui-check`
+
+If any tools and SDKs required by .NET MAUI are missing, maui-check will prompt you to install them. In other case, you are ready now to compile GraphicsControls!.
+
 ## Build the project
 
-Open the GraphicsControls.sln, set GraphicsControls.Sample as started project and press F5.
+Open the GraphicsControls.sln with VS 2022, set GraphicsControls.Sample as started project and press F5.
 
 You can also use the command line:
 
